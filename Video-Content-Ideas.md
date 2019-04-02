@@ -18,6 +18,7 @@ Actually, they want it to be like bootstrap, but it's not that
   - What card variants do I use and when?
   - Typically a designer would be making those decisions, but here's a way to make your own in a pinch
   - Potential flow chart
+  - when to use components and for what - where does spark end, and when does a custom component need to be made
 
 
 Ideas can be turned into blog posts, videos, emails, etc.
