@@ -4,11 +4,15 @@ We currently publish these packages:
 
 ## Vanilla
 
-* [Spark Core](https://www.npmjs.com/package/@sparkdesignsystem/spark)
+* [Spark](https://www.npmjs.com/package/@sparkdesignsystem/spark)
 
 ## Angular
 
-* [Spark Core Angular](https://www.npmjs.com/package/@sparkdesignsystem/spark-angular)
+* [Spark Angular](https://www.npmjs.com/package/@sparkdesignsystem/spark-angular)
+
+## React
+
+* [Spark React](https://www.npmjs.com/package/@sparkdesignsystem/spark-react)
 
 ## Before You Start
 Once you have your updates merged into master, do the following:
