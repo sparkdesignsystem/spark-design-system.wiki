@@ -4,19 +4,11 @@ We currently publish these packages:
 
 ## Vanilla
 
-* [Spark Core](https://www.npmjs.com/package/@sparkdesignsystem/spark-core)
-* [Spark Extras](https://www.npmjs.com/package/@sparkdesignsystem/spark-extras)
-* [Spark Card](https://www.npmjs.com/package/@sparkdesignsystem/spark-card)
-* [Spark Description Table](https://www.npmjs.com/package/@sparkdesignsystem/spark-description-table)
-* [Spark Highlight Board](https://www.npmjs.com/package/@sparkdesignsystem/spark-highlight-board)
+* [Spark Core](https://www.npmjs.com/package/@sparkdesignsystem/spark)
 
 ## Angular
 
-* [Spark Core Angular](https://www.npmjs.com/package/@sparkdesignsystem/spark-core-angular)
-* [Spark Extras Angular Award](https://www.npmjs.com/package/@sparkdesignsystem/spark-extras-angular-award)
-* [Spark Extras Angular Card](https://www.npmjs.com/package/@sparkdesignsystem/spark-extras-angular-card)
-* [Spark Extras Angular Dictionary](https://www.npmjs.com/package/@sparkdesignsystem/spark-extras-angular-dictionary)
-* [Spark Extras Angular Highlight Board](https://www.npmjs.com/package/@sparkdesignsystem/spark-extras-angular-highlight-board)
+* [Spark Core Angular](https://www.npmjs.com/package/@sparkdesignsystem/spark-angular)
 
 ## Before You Start
 Once you have your updates merged into master, do the following:
@@ -29,8 +21,6 @@ Once you have your updates merged into master, do the following:
 ## Publishing Vanilla
 
 We use [Lerna](https://github.com/lerna/lerna) to handle publishing Vanilla packages. 
-
-* For each extras component, update the peer dependency to the next version of spark.
 
 Run these commands:
    
@@ -46,9 +36,17 @@ This will publish the packages to npm.
 
 We publish the generated versions of each Angular project. These versions are located in `src/angular/dist` after the Angular portion of the build is complete.
 
-* Go into each Angular project in the src directory `src/angular/projects` and verify that the version is updated and that the peerDependency on spark-core and any spark-extras packages are updated.
+* Go into the Angular project in the src directory `src/angular/projects` and verify that the version is updated and that the peerDependency on spark is updated.
 * Rerun the Angular build `gulp dev-all` or `gulp dev-spark-angular`
-* Go into each Angular project in the dist directory `src/angular/dist` and run `npm publish`
+* Go into the Angular project in the dist directory `src/angular/dist` and run `npm publish`
+
+## Publishing React
+
+We publish the generated versions of each React project. These versions are located in `src/react/dist` after the React portion of the build is complete.
+
+* Go into the React project in the src directory `src/react/projects` and verify that the version is updated and that the peerDependency on spark is updated.
+* Rerun the React build `gulp dev-all` or `gulp dev-spark-react`
+* Go into the React project in the dist directory `src/react/dist` and run `npm publish`
 
 ## When You're Done
 
