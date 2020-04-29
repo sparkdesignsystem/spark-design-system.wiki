@@ -1,0 +1,20 @@
+# HTML UPGRADE PLAN 
+- [ ] Center columns default widths are now 1232px 
+  - This is a layout component that horizontally centers the page content with a max width. 
+  - 🛠**THINGS TO CHECK:** Search your project for elements with the class ` sprk-o-CenteredColumn` and check those corresponding pages for any breaking UI. 
+- [ ] Spark Green has changed to a darker hue for better contrast and accessibility.
+  - Buttons will most likely be the most noticeable change. 
+  - 🛠**THINGS TO CHECK:** Search your project for anything using `$sprk-green` or any variant of green and make sure everything is okay
+- [ ] Checkbox + Radio Buttons had a visual upgrade.
+  - 🛠**THINGS TO CHECK:** In order to get this upgrade, search your project for radios and checkboxes.
+    - [ ] Radio container (its surrounding div with the `sprk-b-SelectionContainer` class) 
+       - Add a `data-sprk-input="radio"` attribute 
+        - Add `sprk-b-Radio` class
+    - [ ] Radio labels need `sprk-b-Radio__label` as an additional class
+    - [ ] Radio inputs needs `sprk-b-Radio__input` as an additional class
+    - [ ] Checkbox container (its surrounding div with the `sprk-b-SelectionContainer` class) 
+       - Add a `data-sprk-input="checkbox"` attribute 
+        - Add `sprk-b-Checkbox` class
+    - [ ] Checkbox labels need `sprk-b-Checkbox__label` as an additional class
+    - [ ] Checkbox inputs needs `sprk-b-Checkbox__input` as an additional class
+    - [ ] Check our [Storybook instance](https://html.sparkdesignsystem.com/?path=/story/components-input-checkbox--checkbox) for more context.
